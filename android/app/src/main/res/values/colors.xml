@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches AuroraColors.background so the native launch blends into the Flutter splash. -->
+    <color name="splash_background">#090A0E</color>
+</resources>
