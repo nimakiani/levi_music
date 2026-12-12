@@ -1,4 +1,17 @@
-# LEVI — Premium Android Music Player (Flutter)
+# LEVI — Premium Android Music Player
+
+LEVI is a local-first Android music player built with Flutter. It provides a polished dark interface, background playback, library management, playlists, favourites, search, lyrics, equaliser controls, and English/Persian localisation with RTL support.
+
+## Highlights
+
+- Flutter and Dart with Riverpod state management
+- Background audio with `just_audio` and `audio_service`
+- SQLite-backed local music library
+- Playlists, favourites, recently played, and most-played views
+- Search, lyrics, equaliser, settings, and localisation
+- Layered architecture across `core`, `data`, and feature modules
+
+## Technical Notes
 
 ## Run
 ```bash
